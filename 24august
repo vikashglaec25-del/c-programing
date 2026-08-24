@@ -1,0 +1,24 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    int n;
+    scanf("%d",&n);
+    int a[n];
+    for(int i=0;i<6;i++){
+        scanf("%d",&a[i],&a[i+1]);
+    }
+    int rear=n-1;
+    for(int front=0;front<rear;front++){
+        int temp=a[front];
+        a[front]=a[rear];
+        a[rear]=temp;
+        rear--;
+    }
+    for(int i=0;i<n;i++){
+        printf("%d",a[i]);
+    }
+
+    return 0;
+}
